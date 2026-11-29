@@ -1,0 +1,15 @@
+{
+  "item.crimsonhex.chaos_amulet": "Chaos-Amulett",
+  "item.crimsonhex.chaos_amulet.tooltip": "Rote Chaos-Magie pulsiert darin.",
+  "item.crimsonhex.chaos_amulet.keys": "R Strahl · G Telekinese · H Schild · X Hex-Welle · Z Flug",
+  "category.crimsonhex": "Crimson Hex – Chaos-Magie",
+  "key.crimsonhex.beam": "Chaos-Strahl (halten)",
+  "key.crimsonhex.telekinesis": "Telekinese: greifen / werfen",
+  "key.crimsonhex.shield": "Schutzschild an/aus",
+  "key.crimsonhex.hex_wave": "Hex-Welle",
+  "key.crimsonhex.flight": "Chaos-Flug an/aus",
+  "msg.crimsonhex.need_amulet": "Du brauchst ein Chaos-Amulett im Inventar.",
+  "msg.crimsonhex.flight_on": "Chaos-Flug aktiv – Leertaste doppelt drücken zum Abheben",
+  "msg.crimsonhex.flight_off": "Chaos-Flug aus",
+  "msg.crimsonhex.cooldown": "Noch %s s Abklingzeit"
+}

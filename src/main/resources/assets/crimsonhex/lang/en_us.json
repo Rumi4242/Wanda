@@ -1,0 +1,15 @@
+{
+  "item.crimsonhex.chaos_amulet": "Chaos Amulet",
+  "item.crimsonhex.chaos_amulet.tooltip": "Crimson chaos magic pulses within.",
+  "item.crimsonhex.chaos_amulet.keys": "R Beam · G Telekinesis · H Shield · X Hex Wave · Z Flight",
+  "category.crimsonhex": "Crimson Hex – Chaos Magic",
+  "key.crimsonhex.beam": "Chaos Beam (hold)",
+  "key.crimsonhex.telekinesis": "Telekinesis: grab / throw",
+  "key.crimsonhex.shield": "Toggle Shield",
+  "key.crimsonhex.hex_wave": "Hex Wave",
+  "key.crimsonhex.flight": "Toggle Chaos Flight",
+  "msg.crimsonhex.need_amulet": "You need a Chaos Amulet in your inventory.",
+  "msg.crimsonhex.flight_on": "Chaos Flight active – double-tap jump to take off",
+  "msg.crimsonhex.flight_off": "Chaos Flight off",
+  "msg.crimsonhex.cooldown": "%s s cooldown left"
+}

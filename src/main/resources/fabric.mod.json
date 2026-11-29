@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "crimsonhex",
+  "version": "${version}",
+  "name": "Crimson Hex",
+  "description": "Rote Chaos-Magie: Flug mit leuchtenden Händen, Chaos-Strahl, Telekinese, Schutzschild und Hex-Welle – mit eigenen Arm-Animationen.",
+  "authors": ["Mert Özkemik"],
+  "license": "MIT",
+  "icon": "assets/crimsonhex/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.crimsonhex.CrimsonHex"],
+    "client": ["dev.crimsonhex.client.CrimsonHexClient"]
+  },
+  "mixins": ["crimsonhex.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

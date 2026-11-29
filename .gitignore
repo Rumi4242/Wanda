@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+run/
+.idea/
+*.iml
+.vscode/
+build-log.txt
+
+# Fertige Dateien gehoeren in "Releases"
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.mrpack
